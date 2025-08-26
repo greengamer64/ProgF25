@@ -1,6 +1,9 @@
+
 # ProgF25
 
 git status 
 add
 commit 
 log
+
+if you want git to ignore files or folders make a file called .gitignore and put the file names in it
