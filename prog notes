@@ -14,4 +14,9 @@ git remote add origin https://github.com/malikalmasri/ProgLabs
 git branch -M main
 git push -u origin main
 
+
+to download a repo:
+git clone
+
+
 if you want git to ignore files or folders make a file called .gitignore and put the file names in it
