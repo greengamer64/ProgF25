@@ -6,7 +6,7 @@ git init
 git status 
 git add + filename to add 1 file or . to add all files
 git commit -m + "comment"
-!wq to get out of git commit?
+!wq or wq to get out of git commit?
 git log
 
 to upload to github:
