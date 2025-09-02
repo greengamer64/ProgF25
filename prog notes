@@ -1,9 +1,17 @@
 
 # ProgF25
 
+cd go to directory
+git init
 git status 
-add
-commit 
-log
+git add + filename to add 1 file or . to add all files
+git commit -m + "comment"
+!wq to get out of git commit?
+git log
+
+to upload to github:
+git remote add origin https://github.com/malikalmasri/ProgLabs
+git branch -M main
+git push -u origin main
 
 if you want git to ignore files or folders make a file called .gitignore and put the file names in it
