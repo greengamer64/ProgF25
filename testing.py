@@ -22,12 +22,40 @@
 #     print("")
 
 # pyramid with alternating numbers (while loop)
-rows = 5
-i = 0
-while i <= rows - 1:
-    j = 0
-    while j <= i:
-        print(1 + i * 2, end=" ")
-        j += 1
-    i += 1 
-    print("")
+# rows = 5
+# i = 0
+# while i <= rows - 1:
+#     j = 0
+#     while j <= i:
+#         print(1 + i * 2, end=" ")
+#         j += 1
+#     i += 1 
+#     print("")
+
+# def stars(limit):
+#     output = ""
+#     for i in range(1, limit + 1):
+#         output += i * "*" + "\n"
+#     return output.rstrip()
+# print(stars(5))
+
+# rows = 5
+# for i in range(1, rows):
+#     for j in range(1, i + 1):
+#         print(j, end="")
+#     print("")
+
+# stars centered pyramid:
+
+# def pyramid(n):
+#     i = 0
+#     result = ""
+#     for i in range(n):
+#         for j in range(n - i - 1):
+#             result += " "
+#         for k in range(i + 1):
+#             result += "*"
+#         result += "\n"
+#     return result.rstrip()
+
+# print(pyramid(14))
