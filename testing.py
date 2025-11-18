@@ -59,3 +59,10 @@
 #     return result.rstrip()
 
 # print(pyramid(14))
+
+def add_recursive(n):
+    if n == 0:
+        return 0
+    return (n - 1) + add_recursive(n - 1)
+
+print(add_recursive(5))
